@@ -1,44 +1,4 @@
-<style type="text/css">
-	table {
-		width: 100%;
-	}
-	
-	.method {
-		margin-top: 25px;
-		font-size: 20px;
-		display: inline-block;
-	}
-	
-	.method-section {
-		margin-top: 25px;
-		font-size: 16px;
-		display: block;
-	}
-
-	.var-type {
-  		color: #fff;
-		padding: 1px 5px 2px 5px;
-		border-radius: 3px;
-	}
-	
-	.var-type-object {
-  		background-color: #aaa;
-	}
-	
-	.var-type-boolean {
-		background-color: #bbbb00;
-	}
-	
-	.var-type-string {
- 		background-color: #00aaef;
-	}
-	
-	.var-type-all {
-		background-color: #dd0000;
-	}
-</style>
-
-<label class="method">`getFieldValues()`</label>
+###`getFieldValues()`
 
 Gets the list of values for each field of the form.
 
@@ -50,7 +10,7 @@ Gets the list of values for each field of the form.
 
 <label class="var-type var-type-object">Object</label> The list of values for each field of the form.
 
-<label class="method">`setFieldValue(fieldName, value, [skipRegisteredCheck])`</label>
+###`setFieldValue(fieldName, value, [skipRegisteredCheck])`
 
 Sets the value of a field.
 
@@ -83,7 +43,7 @@ Sets the value of a field.
 
 \-
 
-<label class="method">`getFieldValue(fieldName, [skipRegisteredCheck])`</label>
+###`getFieldValue(fieldName, [skipRegisteredCheck])`
 
 Gets the value of a field.
 
@@ -111,7 +71,7 @@ Gets the value of a field.
 
 <label class="var-type var-type-all">*</label> The value of the field
 
-<label class="method">`isFieldValid(fieldName, [skipRegisteredCheck])`</label>
+###`isFieldValid(fieldName, [skipRegisteredCheck])`
 
 Checks whether the field is valid or not.
 
@@ -139,7 +99,7 @@ Checks whether the field is valid or not.
 
 <label class="var-type var-type-boolean">Boolean</label> The field validity.
 
-<label class="method">`isFieldTouched(fieldName, [skipRegisteredCheck])`</label>
+###`isFieldTouched(fieldName, [skipRegisteredCheck])`
 
 Checks whether the field has been touched or not.
 
@@ -167,7 +127,7 @@ Checks whether the field has been touched or not.
 
 <label class="var-type var-type-boolean">Boolean</label> True if the field has been touched. False otherwise.
 
-<label class="method">`hasHelp(fieldName, [skipRegisteredCheck])`</label>
+###`hasHelp(fieldName, [skipRegisteredCheck])`
 
 Determines whether the field has contextual help attached to it or not.
 
@@ -195,7 +155,7 @@ Determines whether the field has contextual help attached to it or not.
 
 <label class="var-type var-type-boolean">Boolean</label> True if the field has contextual help. False otherwise.
 
-<label class="method">`isFieldActive(fieldName, [skipRegisteredCheck])`</label>
+###`isFieldActive(fieldName, [skipRegisteredCheck])`
 
 Cheks whether the field is active or not.
 
@@ -229,7 +189,7 @@ NOTE: A field is consider active if:
 
 <label class="var-type var-type-boolean">Boolean</label> True if the field is active. False otherwise.
 
-<label class="method">`getFielNgModelCtrl(fieldName, [skipRegisteredCheck])`</label>
+###`getFielNgModelCtrl(fieldName, [skipRegisteredCheck])`
 
 Gets the ngModel controller of a field.
 
@@ -257,7 +217,7 @@ Gets the ngModel controller of a field.
 
 <label class="var-type var-type-object">Object</label> The ngModel controller associated to the field.
 
-<label class="method">`forceInvalid(validationRuleCode, [skipRegisteredCheck])`</label>
+###`forceInvalid(validationRuleCode, [skipRegisteredCheck])`
 
 Sets a field as invalid.
 
@@ -285,7 +245,7 @@ Sets a field as invalid.
 
 \-
 
-<label class="method">`forceServerFieldInvalid(fieldName, errorMessage, Index, [skipRegisteredCheck])`</label>
+###`forceServerFieldInvalid(fieldName, errorMessage, Index, [skipRegisteredCheck])`
 
 Forces a field as invalid.
 
@@ -315,7 +275,7 @@ Opposite to the ```forceInvalid``` method, this one manages an ad-hoc error inst
 
 \-
 
-<label class="method">`setActiveField(fieldName, [skipRegisteredCheck])`</label>
+###`setActiveField(fieldName, [skipRegisteredCheck])`
 
 Marks a field as active.
 
@@ -343,7 +303,7 @@ Marks a field as active.
 
 \-
 
-<label class="method">`releaseActiveField(fieldName, [skipRegisteredCheck])`</label>
+###`releaseActiveField(fieldName, [skipRegisteredCheck])`
 
 Releases the active state of a field.
 
@@ -371,7 +331,7 @@ Releases the active state of a field.
 
 \-
 
-<label class="method">`setFieldDirtyTouched(fieldName, [skipRegisteredCheck])`</label>
+###`setFieldDirtyTouched(fieldName, [skipRegisteredCheck])`
 
 Marks a field as dirty and touched.
 
@@ -399,7 +359,7 @@ Marks a field as dirty and touched.
 
 \-
 
-<label class="method">`validateForm([skipRegisteredCheck])`</label>
+###`validateForm([skipRegisteredCheck])`
 
 Checks the validity of the form.
 
@@ -422,7 +382,7 @@ Checks the validity of the form.
 
 \-
 
-<label class="method">`validateFormAndSetDirtyTouched()`</label>
+###`validateFormAndSetDirtyTouched()`
 
 Checks the validity of all the fields of the form, marking them as dirty and touched
 
@@ -434,7 +394,7 @@ Checks the validity of all the fields of the form, marking them as dirty and tou
 
 \-
 
-<label class="method">`giveFieldFocus(fieldName, [skipRegisteredCheck])`</label>
+`giveFieldFocus(fieldName, [skipRegisteredCheck])`
 
 Sets the focus into a field.
 
@@ -462,7 +422,7 @@ Sets the focus into a field.
 
 \-
 
-<label class="method">`giveFirstFieldInvalidFocus()`</label>
+`giveFirstFieldInvalidFocus()`
 
 Sets the focus into the first invalid field of the form.
 
@@ -474,7 +434,7 @@ Sets the focus into the first invalid field of the form.
 
 \-
 
-<label class="method">`registerField(fieldName, [skipRegisteredCheck])`</label>
+`registerField(fieldName, [skipRegisteredCheck])`
 
 Registers a field into the form controller, so its public interface methods will be reachable from there afterwards.
 
@@ -502,7 +462,7 @@ Registers a field into the form controller, so its public interface methods will
 
 \-
 
-<label class="method">`validationRuleCode(validationRuleCode, [skipRegisteredCheck])`</label>
+`validationRuleCode(validationRuleCode, [skipRegisteredCheck])`
 
 Registers a validation rule code into the form controller, so its public interface methods will be reachable from there afterwards.
 
