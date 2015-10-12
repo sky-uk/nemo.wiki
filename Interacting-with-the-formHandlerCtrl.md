@@ -23,18 +23,18 @@ Sets the value of a field.
 		<th>Details</th>		
 	</tr>
 	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
+		<td>`fieldName`</td>
+		<td>`String`</td>
 		<td>The name of the field</td>
 	</tr>
 	<tr style="background-color: #fff;">
-		<td>value</td>
-		<td><label class="var-type var-type-all">*</label></td>
+		<td>`value`</td>
+		<td>`*`</td>
 		<td>The value to be set</td>
 	</tr>		
 	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
+		<td>`skipRegisteredCheck`</td>
+		<td><`Boolean`</td>
 		<td>Ignore non registered field error?</td>
 	</tr>	
 </table>
