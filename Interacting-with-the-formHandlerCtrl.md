@@ -394,7 +394,7 @@ Checks the validity of all the fields of the form, marking them as dirty and tou
 
 \-
 
-`giveFieldFocus(fieldName, [skipRegisteredCheck])`
+###`giveFieldFocus(fieldName, [skipRegisteredCheck])`
 
 Sets the focus into a field.
 
@@ -422,7 +422,7 @@ Sets the focus into a field.
 
 \-
 
-`giveFirstFieldInvalidFocus()`
+###`giveFirstFieldInvalidFocus()`
 
 Sets the focus into the first invalid field of the form.
 
@@ -434,7 +434,7 @@ Sets the focus into the first invalid field of the form.
 
 \-
 
-`registerField(fieldName, [skipRegisteredCheck])`
+###`registerField(fieldName, [skipRegisteredCheck])`
 
 Registers a field into the form controller, so its public interface methods will be reachable from there afterwards.
 
@@ -462,7 +462,7 @@ Registers a field into the form controller, so its public interface methods will
 
 \-
 
-`validationRuleCode(validationRuleCode, [skipRegisteredCheck])`
+###`validationRuleCode(validationRuleCode, [skipRegisteredCheck])`
 
 Registers a validation rule code into the form controller, so its public interface methods will be reachable from there afterwards.
 
