@@ -32,27 +32,14 @@ Gets the value of a field.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
-<label class="var-type var-type-all">*</label> The value of the field
+`*` The value of the field
 
 ###`isFieldValid(fieldName, [skipRegisteredCheck])`
 
@@ -60,27 +47,14 @@ Checks whether the field is valid or not.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
-<label class="var-type var-type-boolean">Boolean</label> The field validity.
+`Boolean` The field validity.
 
 ###`isFieldTouched(fieldName, [skipRegisteredCheck])`
 
@@ -88,27 +62,14 @@ Checks whether the field has been touched or not.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
-<label class="var-type var-type-boolean">Boolean</label> True if the field has been touched. False otherwise.
+`Boolean` True if the field has been touched. False otherwise.
 
 ###`hasHelp(fieldName, [skipRegisteredCheck])`
 
@@ -116,27 +77,14 @@ Determines whether the field has contextual help attached to it or not.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
-<label class="var-type var-type-boolean">Boolean</label> True if the field has contextual help. False otherwise.
+`Boolean` True if the field has contextual help. False otherwise.
 
 ###`isFieldActive(fieldName, [skipRegisteredCheck])`
 
@@ -145,32 +93,18 @@ Cheks whether the field is active or not.
 NOTE: A field is consider active if:
 
 1. It got the focus.
-
 2. No one else got the focus afterwards. 
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
-<label class="var-type var-type-boolean">Boolean</label> True if the field is active. False otherwise.
+`Boolean` True if the field is active. False otherwise.
 
 ###`getFielNgModelCtrl(fieldName, [skipRegisteredCheck])`
 
@@ -178,27 +112,14 @@ Gets the ngModel controller of a field.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
-<label class="var-type var-type-object">Object</label> The ngModel controller associated to the field.
+`Object` The ngModel controller associated to the field.
 
 ###`forceInvalid(validationRuleCode, [skipRegisteredCheck])`
 
@@ -206,23 +127,10 @@ Sets a field as invalid.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>validationRuleCode</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The code of the validation rule</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `validationRuleCode` | `String` | The code of the validation rule |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
@@ -236,23 +144,10 @@ Opposite to the ```forceInvalid``` method, this one manages an ad-hoc error inst
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
@@ -264,23 +159,10 @@ Marks a field as active.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
@@ -292,24 +174,10 @@ Releases the active state of a field.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
-
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 _Returns_
 
 \-
@@ -320,23 +188,10 @@ Marks a field as dirty and touched.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
@@ -348,18 +203,9 @@ Checks the validity of the form.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
@@ -383,23 +229,10 @@ Sets the focus into a field.
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
@@ -423,23 +256,10 @@ Registers a field into the form controller, so its public interface methods will
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>fieldName</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The name of the field</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
@@ -451,23 +271,10 @@ Registers a validation rule code into the form controller, so its public interfa
 
 _Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>validationRuleCode</td>
-		<td><label class="var-type var-type-string">String</label></td>
-		<td>The code of the validation rule</td>
-	</tr>	
-	<tr style="background-color: #fff;">
-		<td>skipRegisteredCheck</td>
-		<td><label class="var-type var-type-boolean">Boolean</label></td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `validationRuleCode` | `String` | The code of the validation rule |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
 _Returns_
 
