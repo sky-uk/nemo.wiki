@@ -1,3 +1,9 @@
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  `left-aligned` | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+
 ###`getFieldValues()`
 
 Gets the list of values for each field of the form.
@@ -14,32 +20,15 @@ _Returns_
 
 Sets the value of a field.
 
-`Parameters`
+_Parameters_
 
-<table style="padding: 0; margin: 0;">
-	<tr style="background-color: #eee;">
-		<th>Param</th>
-		<th>Type</th>
-		<th>Details</th>		
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>`fieldName`</td>
-		<td>`String`</td>
-		<td>The name of the field</td>
-	</tr>
-	<tr style="background-color: #fff;">
-		<td>`value`</td>
-		<td>`*`</td>
-		<td>The value to be set</td>
-	</tr>		
-	<tr style="background-color: #fff;">
-		<td>`skipRegisteredCheck`</td>
-		<td><`Boolean`</td>
-		<td>Ignore non registered field error?</td>
-	</tr>	
-</table>
+| Param | Type | Details |
+|---|---|---|
+| `fieldName` | `String` | The name of the field |
+| `value` | `*` | The value to be set |
+| `skipRegisteredCheck` | `Boolean` | Ignore non registered field error? |
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
