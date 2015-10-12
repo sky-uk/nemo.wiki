@@ -8,13 +8,13 @@ _Parameters_
 
 _Returns_
 
-<label class="var-type var-type-object">Object</label> The list of values for each field of the form.
+`Object` The list of values for each field of the form.
 
 ###`setFieldValue(fieldName, value, [skipRegisteredCheck])`
 
 Sets the value of a field.
 
-<label class="method-section">Parameters</label>
+`Parameters`
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
