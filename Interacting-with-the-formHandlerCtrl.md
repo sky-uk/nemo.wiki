@@ -2,11 +2,11 @@
 
 Gets the list of values for each field of the form.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 \-
 
-<span class="method-section">Returns</span>
+_Returns_
 
 <label class="var-type var-type-object">Object</label> The list of values for each field of the form.
 
