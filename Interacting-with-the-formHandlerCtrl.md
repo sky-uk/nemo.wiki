@@ -1,9 +1,3 @@
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  `left-aligned` | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
-
 ###`getFieldValues()`
 
 Gets the list of values for each field of the form.
@@ -36,7 +30,7 @@ _Returns_
 
 Gets the value of a field.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -56,7 +50,7 @@ Gets the value of a field.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 <label class="var-type var-type-all">*</label> The value of the field
 
@@ -64,7 +58,7 @@ Gets the value of a field.
 
 Checks whether the field is valid or not.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -84,7 +78,7 @@ Checks whether the field is valid or not.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 <label class="var-type var-type-boolean">Boolean</label> The field validity.
 
@@ -92,7 +86,7 @@ Checks whether the field is valid or not.
 
 Checks whether the field has been touched or not.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -112,7 +106,7 @@ Checks whether the field has been touched or not.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 <label class="var-type var-type-boolean">Boolean</label> True if the field has been touched. False otherwise.
 
@@ -120,7 +114,7 @@ Checks whether the field has been touched or not.
 
 Determines whether the field has contextual help attached to it or not.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -140,7 +134,7 @@ Determines whether the field has contextual help attached to it or not.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 <label class="var-type var-type-boolean">Boolean</label> True if the field has contextual help. False otherwise.
 
@@ -154,7 +148,7 @@ NOTE: A field is consider active if:
 
 2. No one else got the focus afterwards. 
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -174,7 +168,7 @@ NOTE: A field is consider active if:
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 <label class="var-type var-type-boolean">Boolean</label> True if the field is active. False otherwise.
 
@@ -182,7 +176,7 @@ NOTE: A field is consider active if:
 
 Gets the ngModel controller of a field.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -202,7 +196,7 @@ Gets the ngModel controller of a field.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 <label class="var-type var-type-object">Object</label> The ngModel controller associated to the field.
 
@@ -210,7 +204,7 @@ Gets the ngModel controller of a field.
 
 Sets a field as invalid.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -230,7 +224,7 @@ Sets a field as invalid.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -240,7 +234,7 @@ Forces a field as invalid.
 
 Opposite to the ```forceInvalid``` method, this one manages an ad-hoc error instead of a registered one.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -260,7 +254,7 @@ Opposite to the ```forceInvalid``` method, this one manages an ad-hoc error inst
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -268,7 +262,7 @@ Opposite to the ```forceInvalid``` method, this one manages an ad-hoc error inst
 
 Marks a field as active.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -288,7 +282,7 @@ Marks a field as active.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -296,7 +290,7 @@ Marks a field as active.
 
 Releases the active state of a field.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -316,7 +310,7 @@ Releases the active state of a field.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -324,7 +318,7 @@ Releases the active state of a field.
 
 Marks a field as dirty and touched.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -344,7 +338,7 @@ Marks a field as dirty and touched.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -352,7 +346,7 @@ Marks a field as dirty and touched.
 
 Checks the validity of the form.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -367,7 +361,7 @@ Checks the validity of the form.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -375,11 +369,11 @@ Checks the validity of the form.
 
 Checks the validity of all the fields of the form, marking them as dirty and touched
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 \-
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -387,7 +381,7 @@ Checks the validity of all the fields of the form, marking them as dirty and tou
 
 Sets the focus into a field.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -407,7 +401,7 @@ Sets the focus into a field.
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -415,11 +409,11 @@ Sets the focus into a field.
 
 Sets the focus into the first invalid field of the form.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 \-
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -427,7 +421,7 @@ Sets the focus into the first invalid field of the form.
 
 Registers a field into the form controller, so its public interface methods will be reachable from there afterwards.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -447,7 +441,7 @@ Registers a field into the form controller, so its public interface methods will
 	</tr>
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
 
@@ -455,7 +449,7 @@ Registers a field into the form controller, so its public interface methods will
 
 Registers a validation rule code into the form controller, so its public interface methods will be reachable from there afterwards.
 
-<label class="method-section">Parameters</label>
+_Parameters_
 
 <table style="padding: 0; margin: 0;">
 	<tr style="background-color: #eee;">
@@ -475,6 +469,6 @@ Registers a validation rule code into the form controller, so its public interfa
 	</tr>	
 </table>
 
-<span class="method-section">Returns</span>
+_Returns_
 
 \-
