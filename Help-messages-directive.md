@@ -1,27 +1,22 @@
-This directive is the responsible to to display contextual help of the input based on its properties.
+This directive is the responsible to display contextual help messages of the input.
 
 ```
-<data-nemo-validation-messages data-model="..."></data-nemo-validation-messages>
+<data-nemo-help-messages 
+    data-field-name="..." 
+    data-model="field.properties.help">
+</data-nemo-help-messages>
 ```
+
+#### ```field-name``` (@)
+
+The semantic reference to the input.
 
 #### ```model``` (=)
 
-##### ```type```
+##### ```code```
 
-The id of the type of validation rule.
+A semantic reference to the help message.
 
-##### ```rules```
+##### ```message```
 
-An array with the list of validation rules instances for the given type.
-
-###### ```id```
-
-The id of the validation rule instance.
-
-###### ```value```
-
-The value of the input that will set the validation rule instance as valid.
-
-###### ```message```
-
-The text to be displayed whenever the validation rule is set as invalid.
+A text to be displayed.
