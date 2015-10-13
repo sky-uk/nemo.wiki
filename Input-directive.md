@@ -1,13 +1,13 @@
 This directive is the responsible to to display an input based on the given type.
 
-```<data-nemo-input model="model"></data-nemo-input>```
+```<data-nemo-input data-model="model"></data-nemo-input>```
 
-## Data model
+#### ```model``` (=)
 
-### ```name```
+##### ```name```
 
 The semantic reference to the input.
 
-### ```type```
+##### ```type```
 
 The id of the type of input.
