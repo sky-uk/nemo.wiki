@@ -1,4 +1,4 @@
-This directive is the responsible to to display contextual help of the input based on its properties.
+This directive is the responsible to to display the error message(s) of the input based on its state.
 
 ```
 <data-nemo-validation-messages data-model="...">
