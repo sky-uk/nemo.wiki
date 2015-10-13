@@ -1,1 +1,13 @@
-.
+* ```required```
+* ```email```
+* ```minlength```
+* ```maxlength```
+* ```mustbeequal```
+* ```inlist```
+* ```pattern```
+* ```notpattern```
+* ```mustnotcontain```
+* ```mustmatch```
+* ```mustmatchcaseinsensitive```
+* ```dependentpattern```
+* ```dependentrequired```
