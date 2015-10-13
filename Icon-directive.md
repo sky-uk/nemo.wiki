@@ -1,4 +1,4 @@
-This directive is the responsible to to display contextual help of the input based on its properties.
+This directive is the responsible to to display a contextual feedback of the state of the input.
 
 ```
 <data-nemo-icon 
