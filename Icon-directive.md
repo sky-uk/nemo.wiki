@@ -2,10 +2,10 @@ This directive is the responsible to to display contextual help of the input bas
 
 ```
 <data-nemo-icon 
-    type="{{getMessageType(field.name)}}" 
-    field-name="{{fieldName}}"
-    on-hover="onIconHover(fieldName)" 
-    on-blur="onIconBlur(fieldName)">
+    data-type="{{getMessageType(field.name)}}" 
+    data-field-name="{{fieldName}}"
+    data-on-hover="onIconHover(fieldName)" 
+    data-on-blur="onIconBlur(fieldName)">
 </data-nemo-icon>
 ```
 
