@@ -1,6 +1,6 @@
 This directive is the responsible to to display an input based on the given type.
 
-```<data-nemo-input data-model="model"></data-nemo-input>```
+```<data-nemo-input data-model="..."></data-nemo-input>```
 
 #### ```model``` (=)
 
