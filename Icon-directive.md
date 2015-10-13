@@ -1,23 +1,30 @@
 This directive is the responsible to to display contextual help of the input based on its properties.
 
-```<data-nemo-icon 
+```
+<data-nemo-icon 
     type="{{getMessageType(field.name)}}" 
-    field-name="{{field.name}}"
+    field-name="{{fieldName}}"
     on-hover="onIconHover(fieldName)" 
-    on-blur="onIconBlur(fieldName)"></data-nemo-icon>```
+    on-blur="onIconBlur(fieldName)">
+</data-nemo-icon>
+```
 
-The different states the icon represents are:
+#### ```type``` (@)
 
-* help (the input has not been touched).
-* error (the field has been touched, and it's invalid).
-* ok (the field has been touched, and it's valid).
+The state to be displayed:
 
-## Data model
+* ```help``` (the input has not been touched).
+* ```error``` (the field has been touched, and it's invalid).
+* ```valid``` (the field has been touched, and it's valid).
 
-### ```name```
+#### ```field-name``` (@)
 
 The semantic reference to the input.
 
-### ```type```
+#### ```on-hover``` (&)
 
-The id of the type of input.
+Callback function triggered when the icon is hovered.
+
+#### ```on-blur``` (&)
+
+Callback function triggered when the icon is blur.
