@@ -10,4 +10,4 @@ The semantic reference to the input.
 
 ##### ```type```
 
-The id of the type of input.
+The id of the [type of input](https://github.com/sky-uk/nowtv-web-nemo/wiki/Input-types).
