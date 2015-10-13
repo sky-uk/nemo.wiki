@@ -1,7 +1,8 @@
 This directive is the responsible to to display contextual help of the input based on its properties.
 
 ```
-<data-nemo-validation-messages data-model="..."></data-nemo-validation-messages>
+<data-nemo-validation-messages data-model="...">
+</data-nemo-validation-messages>
 ```
 
 #### ```model``` (=)
