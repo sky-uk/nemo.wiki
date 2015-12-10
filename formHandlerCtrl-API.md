@@ -1,4 +1,4 @@
-###`getFieldValues()`
+###`getFieldsValues()`
 
 Gets the list of values for each field of the form.
 
